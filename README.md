@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="首页图.png" width="100%" />
+<img src="首页图.jpg" width="100%" />
 
 ### *"兴趣是最好的老师，折腾是最好的课堂。"*
 
